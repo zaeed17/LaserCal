@@ -316,6 +316,10 @@ The suite includes numerical validation using synthetic images with known dimens
 
 Current result: **70 passed**.
 
+## Testing report
+
+The recorded measurement testing report is available at [`docs/LaserCal_Measurement_Testing.pdf`](docs/LaserCal_Measurement_Testing.pdf).
+
 ## Project structure
 
 ```text
@@ -333,6 +337,8 @@ LaserCal/
     graphics.py            ImageView, overlay graphics items
     window.py              Main PySide6 window and actions
     __main__.py            python -m lasercal entry point
+  docs/
+    LaserCal_Measurement_Testing.pdf
   tests/
     conftest.py
     helpers.py             Synthetic affine scene generator
